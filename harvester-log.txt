@@ -1,5 +1,17 @@
 ---------------------------
-Processing for snapshot at 1797292800
+Processing for snapshot at 1797379200
 Chain 1 not available
 Chain 10 not available
 Chain 42161 not available
+/home/ec2-user/hidden-hand-backend/node_modules/redis-parser/lib/parser.js:179
+    return new ReplyError(string)
+           ^
+
+ReplyError: ERR Your database has been temporarily rate-limited, please contact support@upstash.com for further details.
+    at parseError (/home/ec2-user/hidden-hand-backend/node_modules/redis-parser/lib/parser.js:179:12)
+    at parseType (/home/ec2-user/hidden-hand-backend/node_modules/redis-parser/lib/parser.js:302:14) {
+  command: 'QUIT',
+  code: 'ERR'
+}
+
+Node.js v18.18.2
